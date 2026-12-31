@@ -1,0 +1,6 @@
+# Private: Wi-Fi password, addresses and the shutdown key
+PcPowerSwitch/settings.h
+PcPowerSwitch/secrets.h
+key.txt
+*.log
+build/
